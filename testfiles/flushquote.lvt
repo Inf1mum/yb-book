@@ -1,0 +1,34 @@
+% SPDX-FileCopyrightText: Copyright (c) 2021-2026 Yegor Bugayenko
+% SPDX-License-Identifier: MIT
+
+\input{regression-test.tex}
+\documentclass{yb-book}
+\usepackage{silence}\WarningsOff
+\begin{document}
+\START
+\showoutput
+
+\renewcommand*\thetitle{Flush}
+\renewcommand*\theauthor{Yegor Bugayenko}
+
+\chapter{Overview}
+
+\ybQuote{Never tell the truth to people who
+  are not worthy of it}{Mark Twain}{}
+
+Hello, world! How are you?
+
+Hello, world! How are you?
+
+\ybFlushQuote
+
+\begin{wrapfigure}{r}{4.4em}%
+  \rule{4em}{8em}%
+\end{wrapfigure}%
+
+Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you?
+
+Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you? Hello, world! How are you?
+
+\end{document}
+\END
